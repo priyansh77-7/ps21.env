@@ -1,0 +1,6 @@
+{
+  "name": "GraftMesh Commerce",
+  "description": "Multi-service commerce and operations platform connecting React frontends and independent backend microservices over Graftcode Gateway without manual REST APIs or DTOs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
